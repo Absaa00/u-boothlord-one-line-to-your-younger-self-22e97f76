@@ -1,0 +1,10 @@
+# r2 build ignores — one-line-to-your-younger-self (round 2)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+output/
+entry.txt
+*.log
+.DS_Store
+.venv/
+venv/
